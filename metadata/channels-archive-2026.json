@@ -2,14 +2,14 @@
   "signatures": [
     {
       "keyid": "743ef541c53ad1b45fa2fcc9d78cf21a6f0940497fc03cb47ebd3a21d95e890f",
-      "sig": "30450221009b32491efdf2b992fd45a8c2428716ad046727abc396e2e46764042b04b4b4f4022010e1b2f68ba7fc29ccad5ecef46b978879e7415bed966f0980dc4810db80511f"
+      "sig": "3045022067dcad440b2dbbe1cd23e55369abb17fee1394f5cd3686874b541655a94fd5ed022100d820e5eca02b0abd7f3dafecc0e57d21cdac04fbc10b5f697232cb8c38626d93"
     }
   ],
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.36",
-    "version": 37,
-    "expires": "2027-02-02T01:15:58Z",
+    "version": 38,
+    "expires": "2027-02-03T01:20:17Z",
     "targets": {
       "channels/archive/2026/01-01/nightly.toml": {
         "length": 870035,
@@ -3837,6 +3837,36 @@
         "length": 923466,
         "hashes": {
           "sha256": "ede7a6bbaeef1a6b9aa98653048675c05cd303f50bcd51a44722f4ce485ac0da"
+        }
+      },
+      "channels/archive/2026/12-05/1.101-beta.toml": {
+        "length": 890512,
+        "hashes": {
+          "sha256": "09d78edcad1d6734a64b80aeb5417a24fb85f21b005da96eddcbfbfada97e8c6"
+        }
+      },
+      "channels/archive/2026/12-05/1.101.0-beta.5.toml": {
+        "length": 890512,
+        "hashes": {
+          "sha256": "09d78edcad1d6734a64b80aeb5417a24fb85f21b005da96eddcbfbfada97e8c6"
+        }
+      },
+      "channels/archive/2026/12-05/1.101.0-beta.toml": {
+        "length": 890512,
+        "hashes": {
+          "sha256": "09d78edcad1d6734a64b80aeb5417a24fb85f21b005da96eddcbfbfada97e8c6"
+        }
+      },
+      "channels/archive/2026/12-05/beta.toml": {
+        "length": 890512,
+        "hashes": {
+          "sha256": "09d78edcad1d6734a64b80aeb5417a24fb85f21b005da96eddcbfbfada97e8c6"
+        }
+      },
+      "channels/archive/2026/12-05/nightly.toml": {
+        "length": 923466,
+        "hashes": {
+          "sha256": "251b48e5cd409d500cb30d6fccee1515b4f773c3dd45c88ecc8b17ea83bb1705"
         }
       }
     }

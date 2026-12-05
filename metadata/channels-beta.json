@@ -2,14 +2,14 @@
   "signatures": [
     {
       "keyid": "743ef541c53ad1b45fa2fcc9d78cf21a6f0940497fc03cb47ebd3a21d95e890f",
-      "sig": "3044022019f75512f46e7c48050b91c5cd5254fbd6da7928badeb15021781c9125721266022031dcaf9d1f1b53b21849687649d68643ed051038d9787dae8618db3657acfbb2"
+      "sig": "304502204569b19a2c0ecb33fad50ecf12c69d7a55de1d0a70fee6c7e86cfa3f478479e7022100a061c95a0b7ea8f58ea0df67d0b7a1074fae5bc2079a0b9d9843672af59b94ac"
     }
   ],
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.36",
-    "version": 11,
-    "expires": "2027-01-27T01:21:56Z",
+    "version": 12,
+    "expires": "2027-02-03T01:20:17Z",
     "targets": {
       "channels/beta/1.100-beta.toml": {
         "length": 890531,
@@ -98,7 +98,7 @@
       "channels/beta/1.101-beta.toml": {
         "length": 890512,
         "hashes": {
-          "sha256": "6e1aaf80211986b0862ce61454d5b39d072ac77365a9106bbf56d898f3848f7c"
+          "sha256": "09d78edcad1d6734a64b80aeb5417a24fb85f21b005da96eddcbfbfada97e8c6"
         }
       },
       "channels/beta/1.101.0-beta.1.toml": {
@@ -125,10 +125,16 @@
           "sha256": "6e1aaf80211986b0862ce61454d5b39d072ac77365a9106bbf56d898f3848f7c"
         }
       },
+      "channels/beta/1.101.0-beta.5.toml": {
+        "length": 890512,
+        "hashes": {
+          "sha256": "09d78edcad1d6734a64b80aeb5417a24fb85f21b005da96eddcbfbfada97e8c6"
+        }
+      },
       "channels/beta/1.101.0-beta.toml": {
         "length": 890512,
         "hashes": {
-          "sha256": "6e1aaf80211986b0862ce61454d5b39d072ac77365a9106bbf56d898f3848f7c"
+          "sha256": "09d78edcad1d6734a64b80aeb5417a24fb85f21b005da96eddcbfbfada97e8c6"
         }
       },
       "channels/beta/1.75-beta.toml": {
