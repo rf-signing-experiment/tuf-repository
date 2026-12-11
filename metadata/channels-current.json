@@ -2,14 +2,14 @@
   "signatures": [
     {
       "keyid": "743ef541c53ad1b45fa2fcc9d78cf21a6f0940497fc03cb47ebd3a21d95e890f",
-      "sig": "3045022100ada5bd640cd97b662938b9fe8950a33108622d7bf3d7bdf8a6d7c9e92ce206d80220052f2dfab2f68dd0e57c64ac8b68856023d212a94c2f23fd717114bf5b7f6a8f"
+      "sig": "304502204bd54e0918efc5621a8a840d31301cbf230c923867a679629208ceb5cfacf19b022100ebe5a39812e294469c32f2118361a1104c68b276c3480d402c1405938b05c450"
     }
   ],
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.36",
-    "version": 40,
-    "expires": "2027-02-08T10:12:12Z",
+    "version": 41,
+    "expires": "2027-02-09T01:14:33Z",
     "targets": {
       "channels/current/beta.toml": {
         "length": 890512,
@@ -20,7 +20,7 @@
       "channels/current/nightly.toml": {
         "length": 923466,
         "hashes": {
-          "sha256": "c391a85fa264b8bee1b0529db8d16830e9c060e72f84853184c69bc75b3497c6"
+          "sha256": "acfa555e12c9a854617d58f51880b38301d6061b2003d65c9e96b73187dc1944"
         }
       },
       "channels/current/stable.toml": {
