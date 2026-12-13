@@ -2,14 +2,14 @@
   "signatures": [
     {
       "keyid": "743ef541c53ad1b45fa2fcc9d78cf21a6f0940497fc03cb47ebd3a21d95e890f",
-      "sig": "304502200e84ccd62e7ad904136c91678e377b3ac82b22bb89fbe719b8e883cfe7e2080102210096de9cf605da0b51e3abee9c04eec1951f42df25714c96451e17d11d57807867"
+      "sig": "304602210094def5d18a6d52fffd6af4a6cd135434d2f02f1de8b38c7effaf0106765ae0fe022100f66da76ce85d462c08d81763eecb765e5c03ef3f63b5a214c95fd83c1c9b168b"
     }
   ],
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.36",
-    "version": 42,
-    "expires": "2027-02-10T01:13:16Z",
+    "version": 43,
+    "expires": "2027-02-11T01:21:57Z",
     "targets": {
       "channels/archive/2026/01-01/nightly.toml": {
         "length": 870035,
@@ -3909,6 +3909,30 @@
         "length": 923466,
         "hashes": {
           "sha256": "1c5410914aad8fa1cd74a24f70a5faaae60d6acae243bb35b60609d934824863"
+        }
+      },
+      "channels/archive/2026/12-13/1.101-beta.toml": {
+        "length": 890512,
+        "hashes": {
+          "sha256": "1e904ec81a49e5d0f544c0d852d8b3c69281ae57f000171236183f637b2308e7"
+        }
+      },
+      "channels/archive/2026/12-13/1.101.0-beta.6.toml": {
+        "length": 890512,
+        "hashes": {
+          "sha256": "1e904ec81a49e5d0f544c0d852d8b3c69281ae57f000171236183f637b2308e7"
+        }
+      },
+      "channels/archive/2026/12-13/1.101.0-beta.toml": {
+        "length": 890512,
+        "hashes": {
+          "sha256": "1e904ec81a49e5d0f544c0d852d8b3c69281ae57f000171236183f637b2308e7"
+        }
+      },
+      "channels/archive/2026/12-13/beta.toml": {
+        "length": 890512,
+        "hashes": {
+          "sha256": "1e904ec81a49e5d0f544c0d852d8b3c69281ae57f000171236183f637b2308e7"
         }
       }
     }
