@@ -2,14 +2,14 @@
   "signatures": [
     {
       "keyid": "99ba810fc5bb83253051ba0700857e8380dd1094450c8b4f6b11e90e293efae0",
-      "sig": "3046022100bdc39e8b5d0d55377508a7c98ae911ae452f8187624b89fca4887e215ee941ce0221009545fddeabfab949fa1bb2ba19a86ef1b6f00bcf472ad537683f59068683a4cb"
+      "sig": "304502202e36a6754bdba528dc6a89ebd94c390ca5d00a76cfa083c372c20f2fbe08a1300221009330e4981d6e856289a22f14f28ed50c863338a1e4e094d52aa740639fbf6eb1"
     }
   ],
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.36",
-    "version": 3,
-    "expires": "2027-01-02T14:49:52Z",
+    "version": 4,
+    "expires": "2027-02-15T13:48:53Z",
     "targets": {
       "rustup/archive/0.2.0/aarch64-unknown-linux-gnu/rustup-init": {
         "length": 9689448,
@@ -8757,6 +8757,12 @@
         "length": 17245760,
         "hashes": {
           "sha256": "b3b81e3e737bc9465acfa5872c9c0afee7c6430bceaa52c038fbd9f3c327b51d"
+        }
+      },
+      "rustup/archive/1.29.4/aarch64-unknown-linux-gnu/rustup-init": {
+        "length": 20172352,
+        "hashes": {
+          "sha256": "62688ed6e38d7331725d3d7d6029811188350be85d74f07f6edf22929a8a9125"
         }
       },
       "rustup/archive/1.3.0/aarch64-linux-android/rustup-init": {

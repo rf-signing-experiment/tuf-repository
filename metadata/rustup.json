@@ -2,14 +2,14 @@
   "signatures": [
     {
       "keyid": "99ba810fc5bb83253051ba0700857e8380dd1094450c8b4f6b11e90e293efae0",
-      "sig": "3045022100b0787d9cbd5705eb55e65fb4e4a63795111c60dd71ecc03081c8c7703177827b02201d80f54c75ac364984b299b575d407dc98c456aa333377254549455dca43e6fd"
+      "sig": "304602210096cf540c38fa50ff02a3bd19e2d0400cbe961a5aa622f42deaf1e3dcadb4f5a8022100d8b78ae85861db525b2a720cdba89fdc8787d30e7afaf623e78e8a59b8c13566"
     }
   ],
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.36",
-    "version": 3,
-    "expires": "2027-01-02T14:49:52Z",
+    "version": 4,
+    "expires": "2027-02-15T13:48:53Z",
     "targets": {
       "rustup/dist/aarch64-apple-darwin/rustup-init": {
         "length": 11408656,
@@ -344,13 +344,13 @@
       "rustup/release-stable.toml": {
         "length": 40,
         "hashes": {
-          "sha256": "05c8e3276d2e6fbf05f434c52acbc7255f084a3fb09bd32f2926edec7fb9cffe"
+          "sha256": "a39f3df708a71755cc5a273d6e6403af82ff0f3194664eb7a0e39a5132da12ad"
         }
       },
       "rustup/rustup-init.sh": {
         "length": 29915,
         "hashes": {
-          "sha256": "d890e2fef6fa991b19cde2e608199bc1dca4e37f41f884edf8849ff693048de6"
+          "sha256": "ebecdaf415e016c8f33721c5f8fddcd6bfb50e35a571113ff581baa9de4283a1"
         }
       },
       "rustup/rustup-setup.sh": {
