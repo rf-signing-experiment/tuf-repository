@@ -2,14 +2,14 @@
   "signatures": [
     {
       "keyid": "94b015691ffcae2b4ed682ae7de9789dc37d3f923b8d33b8433b0f039561f5f8",
-      "sig": "3045022033ee50a7d8b1d15c4d4b3efcd03ea2b4c47a1d1bd5ec4b25ec81d8c18802a20b022100fde366cd0b0000dcf790ffad58eb47c7979a78ef0dabd56da4a548ae3fad96e5"
+      "sig": "304502200f0628f3627cd88cd0837cb8fd667a3a0f53f57eb234e3a6e4429bc394bfa816022100d6f28768d1463a95264cf4550db2dd041bb8d333bc00f9ed22c0f461b83178f2"
     }
   ],
   "signed": {
     "_type": "snapshot",
     "spec_version": "1.0.36",
-    "version": 56,
-    "expires": "2026-12-31T01:22:20Z",
+    "version": 57,
+    "expires": "2026-12-31T13:49:30Z",
     "meta": {
       "channels-archive-2016.json": {
         "version": 4,
@@ -124,17 +124,17 @@
         }
       },
       "rustup-archive.json": {
-        "version": 3,
-        "length": 368054,
+        "version": 4,
+        "length": 368277,
         "hashes": {
-          "sha256": "78933247c567b25cff50ba005695a57f17d364daf70c6176c56cfd404b78f71e"
+          "sha256": "ae645d7e49defab70e4f73a143447298821442c2316fb2ccd3b70d500b4b0f13"
         }
       },
       "rustup.json": {
-        "version": 3,
-        "length": 12762,
+        "version": 4,
+        "length": 12764,
         "hashes": {
-          "sha256": "3deef6c8670aef03c2d203eb684649f732a06be0fbb6270aef990cdfb45427a6"
+          "sha256": "ee56f38c934b23aab32ff56bd9da80bdb4973cb883942753691ad856a208d165"
         }
       },
       "targets.json": {
