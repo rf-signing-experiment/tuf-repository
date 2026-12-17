@@ -2,14 +2,14 @@
   "signatures": [
     {
       "keyid": "94b015691ffcae2b4ed682ae7de9789dc37d3f923b8d33b8433b0f039561f5f8",
-      "sig": "3046022100892538adc84a2610212ee465ee483d1bb425083c9ff27da57128824b1d14f63a022100bc9f0e09ee03f174ef9e25327f90432b4652df6cdca370d539838e08caaf704a"
+      "sig": "3045022033ee50a7d8b1d15c4d4b3efcd03ea2b4c47a1d1bd5ec4b25ec81d8c18802a20b022100fde366cd0b0000dcf790ffad58eb47c7979a78ef0dabd56da4a548ae3fad96e5"
     }
   ],
   "signed": {
     "_type": "snapshot",
     "spec_version": "1.0.36",
-    "version": 55,
-    "expires": "2026-12-30T01:18:34Z",
+    "version": 56,
+    "expires": "2026-12-31T01:22:20Z",
     "meta": {
       "channels-archive-2016.json": {
         "version": 4,
@@ -82,10 +82,10 @@
         }
       },
       "channels-archive-2026.json": {
-        "version": 47,
-        "length": 135245,
+        "version": 48,
+        "length": 135449,
         "hashes": {
-          "sha256": "24f51624ce8133e675d573c2d86234c33282062dcd758cc26cd3a9468ee1d9fa"
+          "sha256": "f6ce62ffcf04de18fe8ba54c4b8d7d134d1d5de3ed5b2c5eecaf9263ab944a96"
         }
       },
       "channels-archive-2027.json": {
@@ -103,10 +103,10 @@
         }
       },
       "channels-current.json": {
-        "version": 47,
+        "version": 48,
         "length": 1006,
         "hashes": {
-          "sha256": "500856e85cac07133f805b94c2c1c85c37d874785dd079197a2de830ef98f789"
+          "sha256": "5aee41f78f6fb1f9e3e312f8a7e0f7c36b7982f9b2910b5c606f98730618d9fe"
         }
       },
       "channels-stable.json": {
