@@ -1,5 +1,10 @@
 {
-  "signatures": [],
+  "signatures": [
+    {
+      "keyid": "ba793d77eb3418164d4a07f4549ba3965d36b07a1baf684b2bf20ba918eae7fc",
+      "sig": "3046022100f157340b2e47e5f15440ead96993e7624ba557064c77ac909046ae03606ddf3d022100b66936bd0006be9d08e306f80fee59c69f2cefce3d3bdffe48aded9d1e3cd67f"
+    }
+  ],
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.36",
