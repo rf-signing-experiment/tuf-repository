@@ -2,18 +2,18 @@
   "signatures": [
     {
       "keyid": "ba793d77eb3418164d4a07f4549ba3965d36b07a1baf684b2bf20ba918eae7fc",
-      "sig": "3044022047d76649d3affbe01cdc2f9231477bf5b8761cb26ca79c7ded40730f365bbb9e02202719642a04db1ab0eab9f697a8502c35a394102d9193ea06eead1df1b299ef67"
+      "sig": "3046022100c7a0a653f922ce1b1385e722ea50f505d50b22603098c14fe4592d87416e36c1022100a959d4537bd153575733407910542114e3d7a67cd9470b21f4a1794ab8a27b28"
     },
     {
       "keyid": "34b69aef1abdda94710397febd28a17765efa488c3063e88954c39f7e17883f8",
-      "sig": "3045022047fff0bdc5c6187df7e554364acf02c3ce4fb01cedfc172a1b0a4b3420a0670c0221008fad3001ed9b67e205ee88b4476868fa00f8d28232b88800e7f7b8ec25a83b3b"
+      "sig": "3046022100fba63649f6a647c9aa8724708d17393e9650c6d412436de7af8adcd1a8d0b576022100c3147bda458f0d58a6795b95e72ee501524f6548cc87b16cfba282c10b9ca3a4"
     }
   ],
   "signed": {
     "_type": "targets",
     "spec_version": "1.0.36",
-    "version": 4,
-    "expires": "2027-01-04T22:26:54Z",
+    "version": 5,
+    "expires": "2027-02-26T00:44:32Z",
     "targets": {
       "channels/archive/2018/01-01/nightly.toml": {
         "length": 276742,
