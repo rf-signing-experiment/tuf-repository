@@ -2,14 +2,14 @@
   "signatures": [
     {
       "keyid": "94b015691ffcae2b4ed682ae7de9789dc37d3f923b8d33b8433b0f039561f5f8",
-      "sig": "3046022100c49c52c1d836df11158e4be8530489b4b02e8ccd2b0b2d41d199db50b42a4412022100b894b4248005eb031111b66f4c2cff74b6cebec03fa83766a86812fdafaffe2d"
+      "sig": "3045022100df5b46fda6e9023e5bd24cbce4ab26b4a859c012d4cfcc4478bd0945bf9c36770220610d1ee1b8f789059f75e7d83927264ae1ceb790bcb8635105c2328b1091ce17"
     }
   ],
   "signed": {
     "_type": "snapshot",
     "spec_version": "1.0.36",
-    "version": 63,
-    "expires": "2027-01-11T00:48:58Z",
+    "version": 64,
+    "expires": "2027-01-11T00:53:13Z",
     "meta": {
       "channels-archive-2016.json": {
         "version": 4,
@@ -68,10 +68,10 @@
         }
       },
       "channels-archive-2024.json": {
-        "version": 4,
+        "version": 5,
         "length": 140201,
         "hashes": {
-          "sha256": "016aacd07e5f5970b3cc27432e32d277927bf50eb412e28127eb8400009ce627"
+          "sha256": "668dd59e16137d2f97e593b3a67763c1c2d0cef560c366182b08455ea2b2fccc"
         }
       },
       "channels-archive-2025.json": {
